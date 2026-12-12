@@ -1,6 +1,31 @@
 html,
 body,
 #root {
-    height: 100%;
-    margin: 0;
+  height: 100%;
+  margin: 0;
+}
+
+.flex-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  width: 700px;
+  height: 300px;
+}
+
+.flex-container > div {
+  width: 100px;
+  height: 100px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background-color: #DAA520;
+}
+
+.flex-container > div:nth-child(2),
+.flex-container > div:nth-child(4) {
+  align-self: center;
+}
+
+.flex-container > div:nth-child(3) {
+  align-self: flex-end;
 }
